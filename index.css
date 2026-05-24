@@ -1,0 +1,199 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    min-height: 100%;
+}
+
+:root {
+  /* Cor Primária */
+  --color-primary: #0057A8; /* Azul Institucional */
+  --color-primary-hover: #004B87; /* Azul Institucional Hover */
+
+  /* Cor Secundária */
+  --color-secondary: #00A859; /* Verde Vibrante */
+
+  /* Cores de Destaque */
+  --color-accent-orange: #F58220; /* Laranja */
+  --color-accent-yellow: #F6C445; /* Amarelo */
+
+  /* Neutras */
+  --color-neutral-dark: #333333; /* Cinza Escuro */
+  --color-neutral-black: #111111; /* Preto */
+
+  /* Extras */
+  --color-white: #FFFFFF; /* Branco */
+  --color-light-gray: #F5F5F5; /* Cinza Claro */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F3F2F2;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    min-height: 100vh;
+    padding: 16px;
+}
+
+.senha {
+    background-color: var(--color-white);
+    border-radius: 8px;
+    width: 100%;
+    min-height: 64vh;
+    padding: 2rem 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.senha h2 {
+    font-size: 4rem;
+    color: var(--color-neutral-dark);
+}
+
+.senha p {
+    font-size: 32rem;
+    font-weight: bold;
+    color: var(--color-primary);
+    line-height: 0.9;
+    max-width: 100%;
+    text-align: center;
+}
+
+.anteriores {
+    background-color: var(--color-white);
+    border-radius: 8px;
+    padding: 16px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.anteriores h2 {
+    font-size: 2rem;
+    color: var(--color-neutral-dark);
+    margin-bottom: 16px;
+
+}
+
+.senhas-anteriores {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 16px;
+}
+
+.card {
+    background-color: #f9f9f9;
+    /* background-color: #F6C445; */
+    border: 1px solid var(--color-primary);
+    border-radius: 4px;
+    padding: 6rem 10rem;
+    margin-bottom: 8px;
+    max-width: 100%;
+}
+
+.card p {
+    font-size: 6rem;
+    font-weight: bold;
+    color: var(--color-primary);
+    line-height: 1;
+    text-align: center;
+}
+
+@media (max-width: 1280px) {
+    .senha h2 {
+        font-size: 3rem;
+    }
+
+    .senha p {
+        font-size: 24rem;
+    }
+
+    .card {
+        padding: 4rem 6rem;
+    }
+}
+
+@media (max-width: 768px) {
+    main {
+        padding: 8px;
+    }
+
+    .senha {
+        min-height: 56vh;
+        padding: 1.5rem 1rem;
+    }
+
+    .senha h2 {
+        font-size: 2.4rem;
+    }
+
+    .senha p {
+        font-size: 14rem;
+    }
+
+    .anteriores h2 {
+        font-size: 1.5rem;
+    }
+
+    .senhas-anteriores {
+        gap: 1rem;
+        padding: 0;
+    }
+
+    .card {
+        padding: 2rem 4rem;
+    }
+
+    .card p {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .senha {
+        min-height: 50vh;
+    }
+
+    .senha h2 {
+        font-size: 1.75rem;
+    }
+
+    .senha p {
+        font-size: 8rem;
+    }
+
+    .anteriores h2 {
+        font-size: 1.25rem;
+    }
+
+    .card {
+        width: 100%;
+        padding: 1.5rem;
+    }
+
+    .card p {
+        font-size: 3rem;
+    }
+}
